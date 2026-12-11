@@ -1,0 +1,23 @@
+# Cursor indexing exclusions (Kotlin / Jetpack Compose / Gradle).
+# Cursor already respects .gitignore; these keep tracked screenshots, the
+# wrapper jar, and build output out of AI context. Source stays indexed.
+
+# Gradle / Android build output and caches
+.gradle/
+**/build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+
+# Tracked binaries and screenshots
+docs/screenshots/
+gradle/wrapper/gradle-wrapper.jar
+
+# Local secrets and signing material
+local.properties
+keystore.properties
+secrets.properties
+*.jks
+*.keystore
